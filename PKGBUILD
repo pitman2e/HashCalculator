@@ -1,7 +1,7 @@
 # Maintainer: pitman2e
 pkgname=hash-calculator
-pkgver=1.2.0
-pkgrel=3
+pkgver=1.2.1
+pkgrel=1
 pkgdesc="A file hash calculator to verify file integrity"
 arch=('any')
 depends=("dotnet-runtime")
