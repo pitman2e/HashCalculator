@@ -18,7 +18,7 @@ build() {
 }
 
 package() {
-  install -D "${srcdir}/git-src/HashCalculator/bin/Release/net10.0/publish"/* -t "${pkgdir}/usr/share/hash-calculator"
+  install -D "${srcdir}/git-src/HashCalculator/bin/Release/net11.0/publish"/* -t "${pkgdir}/usr/share/hash-calculator"
   mkdir "${pkgdir}/usr/bin/"
   ln -s "${pkgdir}/usr/share/hash-calculator/HashCalculator" "${pkgdir}/usr/bin/hash-calculator"
 }
